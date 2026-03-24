@@ -27,27 +27,40 @@ server.log
 agent-log.json
 *.log
 
-# Environment
+# Environment & Secrets – CRITICAL
 .env
-.env.tmp
-.env.backup
-.env.backup.*
+.env.*
+!.env.example
+.secrets/
+secrets/
+secrets.json
+*.key
+*.pem
+credentials.json
+*_secret*
+*_key*
+
+# Build artifacts
 tsconfig.server.tsbuildinfo
 server-dist/
 bin-dist/
 .nerve/
 tts-config.json
 voice-phrases.json
+
+# Database
+*.sqlite
+*.db
+
+# Test & coverage
 coverage/
 .test-tasks/
-src/test/*.js
 
 # Local review artifacts
 wave-reviews/
 
-# Kanban runtime data (legacy in-repo paths)
+# Kanban runtime data
 server/data/kanban/tasks.json
 server/data/kanban/audit.log
 server-dist/data/kanban/tasks.json
 server-dist/data/kanban/audit.log
-node_modules

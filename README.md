@@ -2,12 +2,11 @@
 
 <img src="docs/nerve-logo-animated.svg" alt="Nerve" width="200" />
 
-# Nerve
+# Nerve – OpenClaw Control UI
 
 **The cockpit OpenClaw deserves.**
 
-*OpenClaw is powerful. Nerve is the interface that makes people say “oh, now I get it."*
-
+*OpenClaw is powerful. Nerve is the interface that makes people say "oh, now I get it."*
 
 [![Star Nerve on GitHub](https://img.shields.io/github/stars/daggerhashimoto/openclaw-nerve?style=for-the-badge&logo=github&label=Star%20Nerve%20on%20GitHub&color=0f172a)](https://github.com/daggerhashimoto/openclaw-nerve)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
@@ -16,9 +15,15 @@
 </div>
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/daggerhashimoto/openclaw-nerve/master/install.sh | bash
+# Quick install (local)
+git clone https://github.com/daggerhashimoto/openclaw-nerve.git
+cd openclaw-nerve
+npm ci
+npm run build
+npm start
 ```
-> *Run the installer, live in 60 seconds*
+
+> **Note:** Nerve connects to an OpenClaw gateway. Make sure OpenClaw is running locally on port `18789` (default). See [OpenClaw docs](https://docs.openclaw.ai).
 
 
 <div align="center">
